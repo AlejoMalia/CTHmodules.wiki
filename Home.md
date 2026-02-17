@@ -152,21 +152,7 @@ npm install cthmodules
     console.log('CTH:', cth);
     console.log('EVEI:', evei);
     
-
 **Full docs & examples:** See [`tests/`](https://github.com/AlejoMalia/CTHmodules/tree/main/tests) and [cthmodules.cc](https://cthmodules.cc).
-
-🎯 Vision & Roadmap
--------------------
-
-### Evolutionary Layers
-
-*   **Foundations (2023–24)**: Qualitative cycles.
-*   **Quantification (2025)**: CTH/EVEI.
-*   **Visualization (2025)**: 10x10 grids.
-*   **Prediction (2025)**: PEE, Black Swans.
-*   **AI Integration (Future)**: Toward true psychohistory.
-
-**Join the Future**: Contribute data, modules, or analyses. Open to academics and builders.
 
 * * *
 
