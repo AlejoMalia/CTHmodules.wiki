@@ -19,13 +19,24 @@
 
 It decomposes history into **five interconnected temporal phases**:
 
-| Phase       | Description                          | Focus |
-|-------------|--------------------------------------|-------|
-| **Before**  | Structural preconditions             | Root causes |
-| **Prelude** | Building tensions and catalysts      | Escalation |
-| **During**  | The event and immediate dynamics     | Peak action |
-| **Transition** | Post-event adaptation             | Change |
-| **After**   | Long-term legacy and residuals       | Legacy |
+### Temporal Phases
+
+CTHmodules structures analysis around **five interconnected temporal phases**, each with a defined **time span** to ensure consistent, scalable quantification.
+
+| Phase          | Time Span                  | Description                              | Focus                  |
+|----------------|----------------------------|------------------------------------------|------------------------|
+| **Before**     | 10 years before event      | Structural preconditions                 | Root causes            |
+| **Prelude**    | 2 years before event       | Building tensions and catalysts          | Escalation             |
+| **During**     | During the event           | The event and immediate dynamics         | Peak action            |
+| **Transition** | 2 years after event        | Post-event adaptation                    | Change                 |
+| **After**      | 10 years after event       | Long-term legacy and residuals           | Legacy                 |
+
+**Why these spans?**  
+- **Macro (10 years)**: Captures deep structural shifts (Before/After).  
+- **Micro (2 years)**: Zooms into acute buildup and fallout (Prelude/Transition).  
+- **Event Core**: The "During" phase anchors everything in the moment of impact.  
+
+This framework allows **ΔCTH** (phase-to-phase deltas) to reveal hidden transitions and predictive signals.
 
 **Core Outputs:**
 - **CTH**: Measures the "environment" (stable = 1, chaotic = 0).
