@@ -15,7 +15,7 @@
 
 ## 📖 What is CTHmodules?
 
-**CTHmodules** is a modular, extensible framework that **quantifies the socio-historical context** of events using the **Tetrasociohistorical Context (CTH)**—a normalized score (0–1) derived from four core dimensions.
+**CTHmodules** is a modular, extensible framework that **quantifies the socio-historical context** of events using the **Tetrasociohistorical Context (CTH)** a normalized score (0–1) derived from four core dimensions.
 
 It decomposes history into **five interconnected temporal phases**:
 
@@ -44,7 +44,7 @@ This framework allows **ΔCTH** (phase-to-phase deltas) to reveal hidden transit
 - **PEE**: Future projections with probabilities.
 - **Patterns**: Visual grids, Black Swans, cycles.
 
-**Mission:** Democratize advanced historical analysis. Turn "what happened" into "why it mattered—and what comes next."
+**Mission:** Democratize advanced historical analysis. Turn "what happened" into "why it mattered and what comes next."
 
 **Key Innovation:** Non-linear time via **Archimedean spirals** for detecting "temporal echoes" (recurring patterns across eras).
 
@@ -68,7 +68,7 @@ The **heart** of the framework. A **0–1 index** quantifying the socio-historic
 - Normalize to [0,1].
 - Weighted sum + **ΔCTH** (phase-to-phase change) to infer gaps.
 
-**ΔCTH**: Tracks transformations—e.g., a revolution's ripple effect.
+**ΔCTH**: Tracks transformations e.g., a revolution's ripple effect.
 
 ### 2. Integral Event Valuation Structure (EVEI)
 **The event's "scorecard."** Measures total historical weight.
@@ -97,7 +97,7 @@ EVEI = (0.4 × CTH) + (0.2 × Indicator A) + (0.25 × Indicator B) + (0.35 × In
 
 ## 🔧 Modules & Tools
 
-All modules are standalone JS files—import what you need.
+All modules are standalone JS files import what you need.
 
 ### Core Analysis
 | Module | Key Functions | What It Does |
