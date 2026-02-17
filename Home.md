@@ -3,8 +3,7 @@
 **CTHmodules** is an open-source JavaScript framework for **quantitative historical analysis**. It transforms qualitative events into measurable data across **five temporal phases**, enabling pattern detection, predictive modeling, and a data-driven approach to understanding human history.
 
 **Inspired by psychohistory** (Asimov), but grounded in real metrics. Built for researchers, historians, developers, and analysts.
-
-**Last Updated:** February 17, 2026  
+ 
 **Version:** 1.0.2 (NPM)  
 **Repository:** [github.com/AlejoMalia/CTHmodules](https://github.com/AlejoMalia/CTHmodules)  
 **NPM Package:** [npmjs.com/package/cthmodules](https://www.npmjs.com/package/cthmodules)  
